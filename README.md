@@ -16,6 +16,8 @@
 | AI 漫剧 | 人物、场景、镜头与制作流程 | [AI 漫剧流水线](https://github.com/Brambleaaaaaa/ai-manju) |
 
 ### 我在 2015 年用 GPT 做游戏
+
+<img src="./assets/desktop-preview.jpg" width="100%" alt="2015 桌面操作叙事试片">
 围绕复古桌面操作、软件窗口和虚构游戏开发叙事设计的动画实验。试片用于验证画面、鼠标轨迹、镜头节奏与离线交互表现，非最终正片。当前无声版为 1920×1080、63 秒。
 
 [查看公开视频与试片下载](https://github.com/Brambleaaaaaa/cinematic-lab/releases)
